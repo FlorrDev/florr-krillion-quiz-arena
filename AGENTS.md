@@ -28,3 +28,10 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Florr Krillion
+- Keep the five public game tabs on the home route with URL search state so everyone can access and share them without sign-in.
+- All quiz writes, mod verification, answer checking, timed runs, and ranking submission go through the kr_game database RPC; clients never receive playable answer keys or choose their own scores.
+- Keep private creator/browser identity hashes in Cloud, with bearer tokens on the originating browser only, so ownership and duplicate daily submissions can be verified.
+- Use protected theme-upload tickets and signed image URLs because workspace policy blocks public buckets; published image read access is limited to published theme paths.
+- Use CSS flower artwork and semantic garden/rarity tokens in styles.css to keep the arcade garden appearance consistent.
