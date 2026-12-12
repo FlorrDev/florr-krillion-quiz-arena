@@ -15,6 +15,13 @@
       "when": 1796947630812,
       "tag": "0001_fix_game_name_conflicts",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1797033828736,
+      "tag": "0002_allow_optional_quiz_rarities_and_current_mod_list",
+      "breakpoints": true
     }
   ]
 }

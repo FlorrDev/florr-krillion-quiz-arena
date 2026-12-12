@@ -35,3 +35,6 @@ use the editor.
 - Keep private creator/browser identity hashes in Cloud, with bearer tokens on the originating browser only, so ownership and duplicate daily submissions can be verified.
 - Use protected theme-upload tickets and signed image URLs because workspace policy blocks public buckets; published image read access is limited to published theme paths.
 - Use CSS flower artwork and semantic garden/rarity tokens in styles.css to keep the arcade garden appearance consistent.
+
+- Normalize optional rarity inputs before publishing; the kr_game RPC independently validates at least one accepted answer per question to prevent client bypasses.
+- Filter mod quiz cards to the current daily and future releases, and refresh while the dashboard is open so replaced editions disappear.

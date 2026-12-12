@@ -18,3 +18,13 @@ export function normalizeAnswer(answer: string) { return answer.trim().toLowerCa
 export function emptyQuestions(): Question[] { return Array.from({length:7},()=>({prompt:'',answers:Object.fromEntries(rarities.map(r=>[r,['']])) as Record<Rarity,string[]>})); }
 export function nextMidnight() { const date = new Date(); date.setUTCDate(date.getUTCDate()+1); date.setUTCHours(0,0,0,0); return date.toISOString().slice(0,16); }
 export function browserToken(key: string) { let value=localStorage.getItem(key); if(!value){value=crypto.randomUUID();localStorage.setItem(key,value);} return value; }
+
+export function prepareQuestions(questions: Question[]): Question[] {
+ return questions.map(q=>({...q,answers:Object.fromEntries(rarities.map(r=>[r,(q.answers[r]??[]).map(a=>a.trim()).filter(Boolean)])) as Record<Rarity,string[]>}));
+}
+export function hasAcceptedAnswer(question: Question) {
+ return rarities.some(r=>question.answers[r]?.some(a=>a.trim()));
+}
+export function currentAndUpcomingQuizzes(quizzes: Quiz[], currentId: string|null, now: number): Quiz[] {
+ return quizzes.filter(q=>q.id===currentId||new Date(q.release_at??q.created_at).getTime()>now);
+}

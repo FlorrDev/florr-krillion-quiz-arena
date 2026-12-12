@@ -191,6 +191,7 @@ export type Database = {
       kr_game: { Args: { action: string; payload?: Json }; Returns: Json }
       kr_hash: { Args: { v: string }; Returns: string }
       kr_is_mod: { Args: { t: string }; Returns: boolean }
+      kr_prepare_questions: { Args: { qs: Json }; Returns: Json }
       kr_release: { Args: Record<PropertyKey, never>; Returns: undefined }
       kr_theme_readable: { Args: { p: string }; Returns: boolean }
       kr_upload_allowed: { Args: { p: string }; Returns: boolean }
