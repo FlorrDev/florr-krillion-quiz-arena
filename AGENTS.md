@@ -38,3 +38,5 @@ use the editor.
 
 - Normalize optional rarity inputs before publishing; the kr_game RPC independently validates at least one accepted answer per question to prevent client bypasses.
 - Filter mod quiz cards to the current daily and future releases, and refresh while the dashboard is open so replaced editions disappear.
+
+- Keep leaderboard previews in ScoreView with accessible dialog controls; expose only ordered rarities from submitted runs through kr_game to protect answers and browser identity.

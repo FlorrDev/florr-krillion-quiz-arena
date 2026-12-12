@@ -7,7 +7,7 @@ export const points = [5,15,30,50,75,100,125,150,200];
 export interface Question { prompt: string; answers: Record<Rarity,string[]> }
 export interface Quiz { id: string; title: string; author: string; plays: number; created_at: string; release_at?: string; questions?: Question[] }
 export interface Theme { id: string; name: string; path: string }
-export interface Score { name: string; score: number; created_at: string }
+export interface Score { name: string; score: number; created_at: string; rarities?: (Rarity|null)[]|null }
 export interface Snapshot { daily: Quiz|null; community: Quiz[]; themes: Theme[]; scores: Score[]; next_release: string|null }
 export interface Result { prompt: string; answer: string; rarity: Rarity|null; points: number }
 export interface Run { id: string; index: number; prompt: string; started: string; results: Result[]; locked: boolean; done: boolean; invalid?: boolean }

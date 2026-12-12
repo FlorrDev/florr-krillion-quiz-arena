@@ -22,6 +22,13 @@
       "when": 1797033828736,
       "tag": "0002_allow_optional_quiz_rarities_and_current_mod_list",
       "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1797034818033,
+      "tag": "0003_leaderboard_question_rarities",
+      "breakpoints": true
     }
   ]
 }

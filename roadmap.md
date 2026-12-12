@@ -7,3 +7,8 @@
 - [x] List only current and upcoming official Krillions and refresh replacements
 - [x] Allow unused rarities in both builders and secure publishing validation
 - [x] Verify optional-answer publishing and scoring live; verify dashboard filtering with controlled replies and regression tests
+
+## Leaderboard rarity previews
+- [ ] Expose submitted question rarities without private answers or identities
+- [ ] Add tiny view buttons and seven-square popups
+- [ ] Verify live entries, Common-only squares, and popup dismissal
